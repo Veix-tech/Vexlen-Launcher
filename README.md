@@ -1,7 +1,7 @@
 # Vexlen-Launcher
 Launch Minecraft from Vexlen!
 
-<img width="700" height="700" alt="Neonowy emblemat oka ośmiornicy" src="https://github.com/user-attachments/assets/7480439a-df70-48e6-aaae-e285af469f83" />
+<img width="400" height="400" alt="Neonowy emblemat oka ośmiornicy" src="https://github.com/user-attachments/assets/7480439a-df70-48e6-aaae-e285af469f83" />
 
 ## Welcome!
 Welcome to the Vexlen Launcher, your Minecraft launcher from Veix!
